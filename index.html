@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Vista Restaurant - Authentic Italian Cuisine</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-utensils me-2"></i>
+                Bella Vista
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reservations">Reservations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-8 mx-auto text-center text-white">
+                    <h1 class="display-3 mb-4 fade-in">Welcome to Bella Vista</h1>
+                    <p class="lead mb-5 fade-in-delay">Experience authentic Italian cuisine in a warm, welcoming atmosphere</p>
+                    <div class="hero-buttons fade-in-delay-2">
+                        <a href="#menu" class="btn btn-primary btn-lg me-3">View Menu</a>
+                        <a href="#reservations" class="btn btn-outline-light btn-lg">Make Reservation</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="about-image">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Restaurant Interior" class="img-fluid rounded shadow">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <h2 class="section-title mb-4">Our Story</h2>
+                        <p class="mb-4">Founded in 1985, Bella Vista has been serving authentic Italian cuisine to our community for over three decades. Our passion for traditional recipes, combined with the finest ingredients, creates an unforgettable dining experience.</p>
+                        <p class="mb-4">Our chefs bring generations of culinary expertise from various regions of Italy, ensuring every dish tells a story of tradition and excellence.</p>
+                        <div class="features-list">
+                            <div class="feature-item mb-3">
+                                <i class="fas fa-check-circle text-primary me-2"></i>
+                                <span>Fresh ingredients sourced daily</span>
+                            </div>
+                            <div class="feature-item mb-3">
+                                <i class="fas fa-check-circle text-primary me-2"></i>
+                                <span>Traditional Italian recipes</span>
+                            </div>
+                            <div class="feature-item mb-3">
+                                <i class="fas fa-check-circle text-primary me-2"></i>
+                                <span>Warm, family-friendly atmosphere</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-subtitle">Discover our carefully crafted dishes</p>
+            </div>
+            
+            <!-- Menu Categories -->
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="menu-categories text-center">
+                        <button class="btn btn-outline-primary me-2 mb-2 category-btn active" data-category="all">All Items</button>
+                        <button class="btn btn-outline-primary me-2 mb-2 category-btn" data-category="Pizza">Pizza</button>
+                        <button class="btn btn-outline-primary me-2 mb-2 category-btn" data-category="Salads">Salads</button>
+                        <button class="btn btn-outline-primary me-2 mb-2 category-btn" data-category="Main Course">Main Course</button>
+                        <button class="btn btn-outline-primary me-2 mb-2 category-btn" data-category="Desserts">Desserts</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Menu Items -->
+            <div id="menu-items" class="row">
+                <!-- Menu items will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservations Section -->
+    <section id="reservations" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Make a Reservation</h2>
+                <p class="section-subtitle">Book your table for an unforgettable dining experience</p>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="reservation-form-container">
+                        <form id="reservation-form" class="needs-validation" novalidate>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Full Name *</label>
+                                    <input type="text" class="form-control" id="name" name="name" required>
+                                    <div class="invalid-feedback">Please provide your full name.</div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" id="email" name="email" required>
+                                    <div class="invalid-feedback">Please provide a valid email address.</div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="phone" class="form-label">Phone Number *</label>
+                                    <input type="tel" class="form-control" id="phone" name="phone" required>
+                                    <div class="invalid-feedback">Please provide your phone number.</div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="guests" class="form-label">Number of Guests *</label>
+                                    <select class="form-select" id="guests" name="guests" required>
+                                        <option value="">Select guests</option>
+                                        <option value="1">1 Guest</option>
+                                        <option value="2">2 Guests</option>
+                                        <option value="3">3 Guests</option>
+                                        <option value="4">4 Guests</option>
+                                        <option value="5">5 Guests</option>
+                                        <option value="6">6 Guests</option>
+                                        <option value="7">7 Guests</option>
+                                        <option value="8">8 Guests</option>
+                                        <option value="9">9 Guests</option>
+                                        <option value="10">10+ Guests</option>
+                                    </select>
+                                    <div class="invalid-feedback">Please select number of guests.</div>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="date" class="form-label">Reservation Date *</label>
+                                    <input type="date" class="form-control" id="date" name="date" required>
+                                    <div class="invalid-feedback">Please select a date.</div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="time" class="form-label">Preferred Time *</label>
+                                    <select class="form-select" id="time" name="time" required>
+                                        <option value="">Select time</option>
+                                        <!-- Time options will be populated dynamically -->
+                                    </select>
+                                    <div class="invalid-feedback">Please select a time.</div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="special-requests" class="form-label">Special Requests</label>
+                                <textarea class="form-control" id="special-requests" name="special_requests" rows="3" placeholder="Any dietary restrictions, special occasions, or other requests..."></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    <i class="fas fa-calendar-check me-2"></i>
+                                    Make Reservation
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title text-white">Contact Us</h2>
+                <p class="section-subtitle">Get in touch with us</p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <div class="contact-info">
+                        <h4 class="mb-4">Restaurant Information</h4>
+                        <div class="contact-item mb-3">
+                            <i class="fas fa-map-marker-alt me-3"></i>
+                            <div>
+                                <strong>Address:</strong><br>
+                                123 Main Street<br>
+                                Downtown, CA 90210
+                            </div>
+                        </div>
+                        <div class="contact-item mb-3">
+                            <i class="fas fa-phone me-3"></i>
+                            <div>
+                                <strong>Phone:</strong><br>
+                                <a href="tel:+15551234567" class="text-white">(555) 123-4567</a>
+                            </div>
+                        </div>
+                        <div class="contact-item mb-3">
+                            <i class="fas fa-envelope me-3"></i>
+                            <div>
+                                <strong>Email:</strong><br>
+                                <a href="mailto:info@bellavista.com" class="text-white">info@bellavista.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item mb-4">
+                            <i class="fas fa-clock me-3"></i>
+                            <div>
+                                <strong>Hours:</strong><br>
+                                Mon-Thu: 11:00 AM - 10:00 PM<br>
+                                Fri-Sat: 11:00 AM - 11:00 PM<br>
+                                Sunday: 10:00 AM - 9:00 PM
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="contact-form">
+                        <h4 class="mb-4">Send us a Message</h4>
+                        <form id="contact-form" class="needs-validation" novalidate>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <input type="text" class="form-control" id="contact-name" name="name" placeholder="Your Name *" required>
+                                    <div class="invalid-feedback">Please provide your name.</div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <input type="email" class="form-control" id="contact-email" name="email" placeholder="Your Email *" required>
+                                    <div class="invalid-feedback">Please provide a valid email.</div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <input type="text" class="form-control" id="contact-phone" name="phone" placeholder="Your Phone">
+                            </div>
+                            <div class="mb-3">
+                                <input type="text" class="form-control" id="contact-subject" name="subject" placeholder="Subject *" required>
+                                <div class="invalid-feedback">Please provide a subject.</div>
+                            </div>
+                            <div class="mb-3">
+                                <textarea class="form-control" id="contact-message" name="message" rows="5" placeholder="Your Message *" required></textarea>
+                                <div class="invalid-feedback">Please provide a message.</div>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane me-2"></i>
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 Bella Vista Restaurant. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Made with <i class="fas fa-heart text-danger"></i> for great food</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Loading Spinner -->
+    <div id="loading-spinner" class="loading-spinner">
+        <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+    </div>
+
+    <!-- Success/Error Messages -->
+    <div id="message-container" class="position-fixed top-0 end-0 p-3" style="z-index: 1050;">
+        <!-- Toast messages will be inserted here -->
+    </div>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
